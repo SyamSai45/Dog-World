@@ -4,8 +4,8 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Gallery  from "./Components/Gallery";
-import DogList from "./components/DogList";
-import Footer from "./components/Footer";
+import DogList from "./Components/DogList";
+import Footer from "./Components/Footer";
 
 const dogs = [
   {
