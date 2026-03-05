@@ -1,0 +1,28 @@
+/* Reset default browser styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root container */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Body styling */
+
+body {
+  font-family: Arial, sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #f5f7fb;
+}
