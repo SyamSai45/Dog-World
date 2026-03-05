@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Routes, Route } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
+import Navbar from "./Components/Navbar";
+import Hero from "./Components/Hero";
 import Gallery  from "./Components/Gallery";
 import DogList from "./Components/DogList";
 import Footer from "./Components/Footer";
